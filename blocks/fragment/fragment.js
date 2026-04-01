@@ -4,7 +4,10 @@
  * https://www.aem.live/developer/block-collection/fragment
  */
 
+<<<<<<< HEAD
 // eslint-disable-next-line import/no-cycle
+=======
+>>>>>>> a9562a5 (Initial commit)
 import {
   decorateMain,
 } from '../../scripts/scripts.js';
